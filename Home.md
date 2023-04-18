@@ -53,11 +53,11 @@ to the engine version 1.07 is ready. Estimated date of completion of works - New
 
 [www.serioussite.ru](https://www.serioussite.ru/news/serious_sam_origins/2013-10-13-463)  
 
-##### Trailer:   
+Trailer:   
 
 [![Watch the video2](https://img.youtube.com/vi/Mx6XE7VCYQU/hqdefault.jpg)](https://www.youtube.com/watch?v=Mx6XE7VCYQU "Serious Sam Origins Trailer")
 
-##### Unfortunately, for unknown reasons, the Serious Sam Origins team froze the project in 2016 and completely stopped its development.
+Unfortunately, for unknown reasons, the Serious Sam Origins team froze the project in 2016 and completely stopped its development.
 
 #### Serious Sam Alpha Remake
 
@@ -74,7 +74,7 @@ In the august of 2015, the first version of Serious Sam Alpha Remake 1.3 was rel
 [www.serioussite.ru](https://www.serioussite.ru/forum/6-3507-1)  
 For another four years, Zdzichu was finalizing the modification, and in 2019 the final version of the mod 1.5 was released.
 
-##### Serious Sam Alpha Remake 1.5 Preview
+Serious Sam Alpha Remake 1.5 Preview
 
 
 [![IMAGE ALT TEXT](https://img.youtube.com/vi/BGdTh-W5qrw/hqdefault.jpg)](https://www.youtube.com/watch?v=BGdTh-W5qrw "Serious Sam Alpha Remake preview")
